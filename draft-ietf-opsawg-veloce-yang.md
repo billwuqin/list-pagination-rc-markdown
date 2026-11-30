@@ -365,8 +365,8 @@ the IANA maintained table.
 YANG Tree diagrams are not managed through this indirection. They remain
 included in their entirety directly in the document, marked non-normative, since
 they are quite instructive and give a compact, useful overview of the
-structure of a module at the time the RFC was published. They are expected to be regenerated to match
-whichever module revision the document currently describes.
+structure of a module at the time the RFC was published. They are expected to be have
+been generated to match whichever module revision the document currently describes.
 
 The Lifecycle of the references is detailed below.
 In order to provide the best introduction to the life cycle, the process will be started from the
@@ -384,6 +384,7 @@ The files are edited as desired and then an annotated (possibly signed) git tag 
 IANA will be contacted, and the following template is filled out by the proposer to add a new entry:
 
 ~~~
+   entrytype:        PROPOSED
    File Tag:              <same filetag as the entry being updated,
                             or a new tag for a net-new module>
    File Type:             <YANG | SID >
