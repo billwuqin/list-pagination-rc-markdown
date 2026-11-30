@@ -5,14 +5,14 @@
 Network Configuration                                          K. Watsen
 Internet-Draft                                           Watsen Networks
 Intended status: Standards Track                                   Q. Wu
-Expires: 27 March 2026                                            Huawei
+Expires: 3 June 2027                                              Huawei
                                                             P. Andersson
                                                                    Cisco
                                                               O. Hagsand
                                                                    SUNET
                                                                    H. Li
                                                                       HP
-                                                       23 September 2025
+                                                        30 November 2026
 
 
              RESTCONF Extensions to Support List Pagination
@@ -54,11 +54,11 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 27 March 2026.
+   This Internet-Draft will expire on 3 June 2027.
 
 Copyright Notice
 
-   Copyright (c) 2025 IETF Trust and the persons identified as the
+   Copyright (c) 2026 IETF Trust and the persons identified as the
    document authors.  All rights reserved.
 
    This document is subject to BCP 78 and the IETF Trust's Legal
@@ -437,9 +437,9 @@ Table of Contents
               Watsen, K., Wu, Q., Andersson, P., Hagsand, O., and H. Li,
               "List Pagination for YANG-driven Protocols", Work in
               Progress, Internet-Draft, draft-ietf-netconf-list-
-              pagination-07, 3 April 2025,
+              pagination-15, 30 October 2026,
               <https://datatracker.ietf.org/doc/html/draft-ietf-netconf-
-              list-pagination-07>.
+              list-pagination-15>.
 
    [RFC2119]  Bradner, S., "Key words for use in RFCs to Indicate
               Requirement Levels", BCP 14, RFC 2119,
